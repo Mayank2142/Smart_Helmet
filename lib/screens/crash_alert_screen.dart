@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../theme/app_theme.dart';
@@ -52,6 +53,7 @@ class _CrashAlertScreenState extends State<CrashAlertScreen>
   void initState() {
     super.initState();
     _initAnimations();
+    HapticFeedback.heavyImpact();
     _loadData();
     if (!widget.isTestMode) {
       _startCountdown();
@@ -125,6 +127,10 @@ class _CrashAlertScreenState extends State<CrashAlertScreen>
           _sent = true;
         });
         _showResultSnackbar(result.success, result.message);
+        if (result.success) {
+          SystemSound.play(SystemSoundType.alert);
+          HapticFeedback.vibrate();
+        }
         widget.onAlertSent();
         await Future.delayed(const Duration(seconds: 3));
         if (mounted) Navigator.of(context).pop();
