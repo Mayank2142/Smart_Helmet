@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "622122883508",
+    "firebase_url": "https://smart-helmet-app-38e1d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-helmet-app-38e1d",
+    "storage_bucket": "smart-helmet-app-38e1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622122883508:android:3980d2acd733491c81bae1",
+        "android_client_info": {
+          "package_name": "com.example.smart_helmet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD86vqea9KbTl2xMx4br37espP7zoGkdok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
